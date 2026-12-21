@@ -164,6 +164,7 @@ h3 {
   width: 35px;
   height: 32px;
   object-fit: contain;
+  transform: translateY(4px);
 }
 
 .site-nav {
@@ -794,16 +795,17 @@ td {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 34px 20px;
+  align-items: start;
 }
 
-.merch-placeholder {
-  min-height: 520px;
-  background: var(--green-100);
+.merch-image {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
-.merch-placeholder--wide {
+.merch-image--wide {
   grid-column: 1 / -1;
-  min-height: 680px;
 }
 
 @media (max-width: 1450px) {
@@ -925,14 +927,6 @@ td {
 
   .grid-examples .edge-note {
     font-size: 14px;
-  }
-
-  .merch-placeholder {
-    min-height: 300px;
-  }
-
-  .merch-placeholder--wide {
-    min-height: 470px;
   }
 }
 
@@ -1090,14 +1084,6 @@ td {
 
   .merch-gallery {
     gap: 18px;
-  }
-
-  .merch-placeholder {
-    min-height: 250px;
-  }
-
-  .merch-placeholder--wide {
-    min-height: 340px;
   }
 }
 
@@ -1720,13 +1706,5 @@ td {
 
   .merch-gallery {
     gap: 14px;
-  }
-
-  .merch-placeholder {
-    min-height: 180px;
-  }
-
-  .merch-placeholder--wide {
-    min-height: 240px;
   }
 }
